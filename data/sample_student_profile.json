@@ -1,0 +1,8 @@
+{
+  "student_id": "student-001",
+  "grade_level": 11,
+  "interests": ["engineering", "ai", "computer science"],
+  "max_budget_usd": 5000,
+  "preferred_modality": "in_person",
+  "location_preference": "US"
+}

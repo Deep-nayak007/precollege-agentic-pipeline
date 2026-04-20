@@ -1,0 +1,23 @@
+{
+  "https://summer.mit.edu/": "mit_seed.html",
+  "https://summer.mit.edu/programs/ai-computing-academy/": "mit_ai_program.html",
+  "https://summer.mit.edu/programs/ai-computing-academy/apply": "mit_ai_apply.html",
+  "https://summer.mit.edu/programs/biotech-innovation-lab/": "mit_biotech_program.html",
+  "https://summer.mit.edu/programs/biotech-innovation-lab/admissions": "mit_biotech_admissions.html",
+
+  "https://precollegiate.sps.columbia.edu/": "columbia_seed.html",
+  "https://precollegiate.sps.columbia.edu/programs/data-science-institute": "columbia_data_program.html",
+  "https://precollegiate.sps.columbia.edu/programs/data-science-institute/admissions": "columbia_data_admissions.html",
+
+  "https://summer.harvard.edu/high-school-programs/": "harvard_seed.html",
+  "https://summer.harvard.edu/programs/pre-college-program/": "harvard_precollege_program.html",
+  "https://summer.harvard.edu/programs/pre-college-program/apply/": "harvard_precollege_apply.html",
+
+  "https://summer.stanford.edu/": "stanford_seed.html",
+  "https://summer.stanford.edu/programs/stanford-pre-collegiate-studies": "stanford_precollegiate_program.html",
+  "https://summer.stanford.edu/programs/stanford-pre-collegiate-studies/eligibility": "stanford_precollegiate_eligibility.html",
+
+  "https://www.bu.edu/summer/high-school-programs/": "bu_seed.html",
+  "https://www.bu.edu/summer/programs/computer-science-academy/": "bu_cs_program.html",
+  "https://www.bu.edu/summer/programs/computer-science-academy/apply/": "bu_cs_apply.html"
+}
